@@ -1,0 +1,173 @@
+import type { Recipe } from "./types"
+
+export const recipes: Recipe[] = [
+  {
+    id: "rec_101",
+    name: "Paneer Butter Masala",
+    cuisine: "Indian",
+    isVegetarian: true,
+    prepTimeMinutes: 40,
+    ingredients: ["paneer", "tomato", "cream", "butter", "spices", "onion", "garlic", "ginger"],
+    difficulty: "medium",
+    instructions:
+      "Step 1: Cube the paneer and lightly fry until golden. Step 2: Blend tomatoes, onions, and cashews into a smooth paste. Step 3: Heat butter in a pan, add the paste and cook for 10 minutes. Step 4: Add cream, spices, and paneer. Step 5: Simmer for 15 minutes and garnish with coriander.",
+    tags: ["dinner", "rich", "party", "main course"],
+    image: "/paneer-butter-masala-indian-curry.jpg",
+  },
+  {
+    id: "rec_102",
+    name: "Spaghetti Carbonara",
+    cuisine: "Italian",
+    isVegetarian: false,
+    prepTimeMinutes: 25,
+    ingredients: ["spaghetti", "eggs", "parmesan", "bacon", "garlic", "black pepper"],
+    difficulty: "medium",
+    instructions:
+      "Step 1: Cook spaghetti according to package instructions. Step 2: Fry bacon until crispy, add garlic. Step 3: Mix eggs with parmesan and pepper. Step 4: Toss hot pasta with bacon, then quickly mix in egg mixture. Step 5: Serve immediately with extra parmesan.",
+    tags: ["dinner", "pasta", "comfort food"],
+    image: "/spaghetti-carbonara-pasta.jpg",
+  },
+  {
+    id: "rec_103",
+    name: "Vegetable Stir Fry",
+    cuisine: "Chinese",
+    isVegetarian: true,
+    prepTimeMinutes: 20,
+    ingredients: ["broccoli", "bell pepper", "carrot", "soy sauce", "garlic", "ginger", "sesame oil"],
+    difficulty: "easy",
+    instructions:
+      "Step 1: Chop all vegetables into bite-sized pieces. Step 2: Heat sesame oil in a wok over high heat. Step 3: Add garlic and ginger, stir for 30 seconds. Step 4: Add vegetables and stir fry for 5-7 minutes. Step 5: Add soy sauce and toss well before serving.",
+    tags: ["quick", "healthy", "lunch", "vegan"],
+    image: "/vegetable-stir-fry-chinese.jpg",
+  },
+  {
+    id: "rec_104",
+    name: "Chicken Tikka Masala",
+    cuisine: "Indian",
+    isVegetarian: false,
+    prepTimeMinutes: 50,
+    ingredients: ["chicken", "yogurt", "tomato", "cream", "spices", "onion", "garlic", "ginger"],
+    difficulty: "medium",
+    instructions:
+      "Step 1: Marinate chicken in yogurt and spices for 2 hours. Step 2: Grill or bake chicken until charred. Step 3: Make a creamy tomato sauce with onions, garlic, and spices. Step 4: Add grilled chicken to the sauce. Step 5: Simmer and finish with cream.",
+    tags: ["dinner", "spicy", "main course"],
+    image: "/chicken-tikka-masala.png",
+  },
+  {
+    id: "rec_105",
+    name: "Caesar Salad",
+    cuisine: "American",
+    isVegetarian: true,
+    prepTimeMinutes: 15,
+    ingredients: ["romaine lettuce", "parmesan", "croutons", "caesar dressing", "lemon", "garlic"],
+    difficulty: "easy",
+    instructions:
+      "Step 1: Wash and chop romaine lettuce. Step 2: Make dressing with garlic, lemon, and parmesan. Step 3: Toss lettuce with dressing. Step 4: Top with croutons and shaved parmesan. Step 5: Serve immediately.",
+    tags: ["lunch", "healthy", "salad", "quick"],
+    image: "/caesar-salad-fresh.jpg",
+  },
+  {
+    id: "rec_106",
+    name: "Pad Thai",
+    cuisine: "Thai",
+    isVegetarian: false,
+    prepTimeMinutes: 30,
+    ingredients: ["rice noodles", "shrimp", "tofu", "egg", "bean sprouts", "peanuts", "tamarind", "fish sauce"],
+    difficulty: "medium",
+    instructions:
+      "Step 1: Soak rice noodles in warm water. Step 2: Make pad thai sauce with tamarind and fish sauce. Step 3: Stir fry shrimp and tofu, push aside and scramble egg. Step 4: Add noodles and sauce, toss together. Step 5: Top with peanuts and bean sprouts.",
+    tags: ["dinner", "noodles", "street food"],
+    image: "/pad-thai-noodles.png",
+  },
+  {
+    id: "rec_107",
+    name: "Mushroom Risotto",
+    cuisine: "Italian",
+    isVegetarian: true,
+    prepTimeMinutes: 45,
+    ingredients: ["arborio rice", "mushrooms", "parmesan", "white wine", "vegetable broth", "onion", "butter"],
+    difficulty: "hard",
+    instructions:
+      "Step 1: Sauté mushrooms until golden, set aside. Step 2: Cook onion in butter, add rice and toast. Step 3: Add wine and stir until absorbed. Step 4: Gradually add warm broth, stirring constantly. Step 5: Finish with mushrooms, parmesan, and butter.",
+    tags: ["dinner", "comfort food", "elegant"],
+    image: "/mushroom-risotto-italian.jpg",
+  },
+  {
+    id: "rec_108",
+    name: "Tacos Al Pastor",
+    cuisine: "Mexican",
+    isVegetarian: false,
+    prepTimeMinutes: 60,
+    ingredients: ["pork", "pineapple", "achiote", "onion", "cilantro", "tortillas", "lime"],
+    difficulty: "hard",
+    instructions:
+      "Step 1: Marinate pork in achiote and pineapple juice overnight. Step 2: Grill or roast pork until caramelized. Step 3: Slice thinly against the grain. Step 4: Warm tortillas and assemble with onion and cilantro. Step 5: Serve with lime wedges.",
+    tags: ["dinner", "street food", "party"],
+    image: "/tacos-al-pastor-mexican.jpg",
+  },
+  {
+    id: "rec_109",
+    name: "Greek Salad",
+    cuisine: "Greek",
+    isVegetarian: true,
+    prepTimeMinutes: 10,
+    ingredients: ["cucumber", "tomato", "feta cheese", "olives", "red onion", "olive oil", "oregano"],
+    difficulty: "easy",
+    instructions:
+      "Step 1: Chop cucumber, tomatoes, and red onion. Step 2: Combine in a bowl with olives. Step 3: Add crumbled feta on top. Step 4: Drizzle with olive oil and sprinkle oregano. Step 5: Toss gently and serve.",
+    tags: ["lunch", "healthy", "salad", "quick", "summer"],
+    image: "/greek-salad-feta.jpg",
+  },
+  {
+    id: "rec_110",
+    name: "Butter Chicken",
+    cuisine: "Indian",
+    isVegetarian: false,
+    prepTimeMinutes: 45,
+    ingredients: ["chicken", "butter", "tomato", "cream", "spices", "garlic", "ginger", "kasuri methi"],
+    difficulty: "medium",
+    instructions:
+      "Step 1: Marinate chicken in yogurt and spices. Step 2: Grill or pan-fry chicken pieces. Step 3: Make tomato-based sauce with butter and spices. Step 4: Add cream and kasuri methi. Step 5: Add chicken and simmer for 10 minutes.",
+    tags: ["dinner", "rich", "main course", "comfort food"],
+    image: "/butter-chicken-indian.jpg",
+  },
+  {
+    id: "rec_111",
+    name: "Avocado Toast",
+    cuisine: "American",
+    isVegetarian: true,
+    prepTimeMinutes: 10,
+    ingredients: ["bread", "avocado", "lime", "salt", "red pepper flakes", "egg"],
+    difficulty: "easy",
+    instructions:
+      "Step 1: Toast bread until golden and crispy. Step 2: Mash avocado with lime juice and salt. Step 3: Spread avocado on toast. Step 4: Top with a poached or fried egg. Step 5: Sprinkle with red pepper flakes.",
+    tags: ["breakfast", "quick", "healthy", "brunch"],
+    image: "/avocado-toast-egg.png",
+  },
+  {
+    id: "rec_112",
+    name: "Beef Pho",
+    cuisine: "Vietnamese",
+    isVegetarian: false,
+    prepTimeMinutes: 120,
+    ingredients: [
+      "beef bones",
+      "rice noodles",
+      "beef sirloin",
+      "onion",
+      "ginger",
+      "star anise",
+      "cinnamon",
+      "fish sauce",
+    ],
+    difficulty: "hard",
+    instructions:
+      "Step 1: Char onion and ginger, then simmer with beef bones for hours. Step 2: Strain broth and season with fish sauce. Step 3: Cook rice noodles separately. Step 4: Slice beef thinly. Step 5: Assemble with noodles, raw beef, and hot broth. Add herbs and lime.",
+    tags: ["soup", "comfort food", "winter"],
+    image: "/beef-pho-vietnamese-soup.jpg",
+  },
+]
+
+export const cuisines = [...new Set(recipes.map((r) => r.cuisine))]
+export const allTags = [...new Set(recipes.flatMap((r) => r.tags))]
+export const allIngredients = [...new Set(recipes.flatMap((r) => r.ingredients))]
